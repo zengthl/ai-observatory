@@ -1,29 +1,29 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "sources": {
   "artificial_analysis": {
    "status": "unavailable",
-   "fetched_at": "2026-12-08T07:22:40.474Z"
+   "fetched_at": "2026-12-09T06:19:24.803Z"
   },
   "lmarena": {
    "status": "unavailable",
-   "fetched_at": "2026-12-08T07:22:40.474Z"
+   "fetched_at": "2026-12-09T06:19:24.803Z"
   },
   "swebench": {
    "status": "ok",
-   "fetched_at": "2026-12-08T07:22:40.474Z"
+   "fetched_at": "2026-12-09T06:19:24.803Z"
   },
   "livebench": {
    "status": "ok",
-   "fetched_at": "2026-12-08T07:22:40.474Z"
+   "fetched_at": "2026-12-09T06:19:24.803Z"
   },
   "openllm": {
    "status": "ok",
-   "fetched_at": "2026-12-08T07:22:40.474Z"
+   "fetched_at": "2026-12-09T06:19:24.803Z"
   },
   "livecodebench": {
    "status": "ok",
-   "fetched_at": "2026-12-08T07:22:40.474Z"
+   "fetched_at": "2026-12-09T06:19:24.803Z"
   }
  },
  "llm": {
@@ -479,15 +479,15 @@
     "delta_score": 0
    },
    {
-    "model_id": "yi-34b",
-    "score": 55.3,
-    "rank_prev": 2,
-    "delta_score": 0
-   },
-   {
     "model_id": "yi-15-9b",
     "score": 55.3,
     "rank_prev": 3,
+    "delta_score": 0
+   },
+   {
+    "model_id": "yi-34b",
+    "score": 55.3,
+    "rank_prev": 2,
     "delta_score": 0
    },
    {

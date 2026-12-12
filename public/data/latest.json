@@ -1,29 +1,29 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "sources": {
   "artificial_analysis": {
    "status": "unavailable",
-   "fetched_at": "2026-12-11T11:20:21.548Z"
+   "fetched_at": "2026-12-12T11:39:44.250Z"
   },
   "lmarena": {
    "status": "unavailable",
-   "fetched_at": "2026-12-11T11:20:21.548Z"
+   "fetched_at": "2026-12-12T11:39:44.250Z"
   },
   "swebench": {
    "status": "ok",
-   "fetched_at": "2026-12-11T11:20:21.548Z"
+   "fetched_at": "2026-12-12T11:39:44.250Z"
   },
   "livebench": {
    "status": "ok",
-   "fetched_at": "2026-12-11T11:20:21.548Z"
+   "fetched_at": "2026-12-12T11:39:44.250Z"
   },
   "openllm": {
    "status": "ok",
-   "fetched_at": "2026-12-11T11:20:21.548Z"
+   "fetched_at": "2026-12-12T11:39:44.250Z"
   },
   "livecodebench": {
    "status": "ok",
-   "fetched_at": "2026-12-11T11:20:21.548Z"
+   "fetched_at": "2026-12-12T11:39:44.250Z"
   }
  },
  "llm": {

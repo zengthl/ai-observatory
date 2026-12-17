@@ -1,29 +1,29 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "sources": {
   "artificial_analysis": {
    "status": "unavailable",
-   "fetched_at": "2026-12-16T09:40:53.953Z"
+   "fetched_at": "2026-12-17T02:00:05.630Z"
   },
   "lmarena": {
    "status": "unavailable",
-   "fetched_at": "2026-12-16T09:40:53.953Z"
+   "fetched_at": "2026-12-17T02:00:05.630Z"
   },
   "swebench": {
    "status": "ok",
-   "fetched_at": "2026-12-16T09:40:53.953Z"
+   "fetched_at": "2026-12-17T02:00:05.630Z"
   },
   "livebench": {
    "status": "ok",
-   "fetched_at": "2026-12-16T09:40:53.953Z"
+   "fetched_at": "2026-12-17T02:00:05.630Z"
   },
   "openllm": {
    "status": "ok",
-   "fetched_at": "2026-12-16T09:40:53.953Z"
+   "fetched_at": "2026-12-17T02:00:05.630Z"
   },
   "livecodebench": {
    "status": "ok",
-   "fetched_at": "2026-12-16T09:40:53.953Z"
+   "fetched_at": "2026-12-17T02:00:05.630Z"
   }
  },
  "llm": {
@@ -424,10 +424,52 @@
   ],
   "openllm_mmlu": [
    {
+    "model_id": "llama-31-70b",
+    "score": 61.7,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "mistral-large-2411",
+    "score": 61.3,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-33-70b",
+    "score": 61.1,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "phi-4",
+    "score": 61.1,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-3-70b",
+    "score": 60.2,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "phi-3-medium",
+    "score": 58.7,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
     "model_id": "yi-15-34b",
     "score": 56.8,
     "rank_prev": 1,
     "delta_score": 0
+   },
+   {
+    "model_id": "phi-3-small",
+    "score": 55.6,
+    "rank_prev": null,
+    "delta_score": null
    },
    {
     "model_id": "yi-34b",
@@ -442,18 +484,96 @@
     "delta_score": 0
    },
    {
+    "model_id": "llama-2-70b",
+    "score": 51.9,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "mixtral-8x7b",
+    "score": 47,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-31-8b",
+    "score": 46.7,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "mistral-7b-instruct",
+    "score": 46,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "mistral-nemo",
+    "score": 45.9,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
     "model_id": "llama-3-8b",
-    "score": 39.8,
+    "score": 44.8,
     "rank_prev": 4,
-    "delta_score": 0
+    "delta_score": 5
+   },
+   {
+    "model_id": "ministral-8b",
+    "score": 43.8,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-32-3b",
+    "score": 42,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-2-13b",
+    "score": 41.1,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-2-7b",
+    "score": 36.2,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-32-1b",
+    "score": 33.4,
+    "rank_prev": null,
+    "delta_score": null
    }
   ],
   "openllm_arc": [
+   {
+    "model_id": "llama-3-70b",
+    "score": 70.7,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "phi-3-medium",
+    "score": 69.9,
+    "rank_prev": null,
+    "delta_score": null
+   },
    {
     "model_id": "yi-15-34b",
     "score": 67.6,
     "rank_prev": 1,
     "delta_score": 0
+   },
+   {
+    "model_id": "llama-2-70b",
+    "score": 67.6,
+    "rank_prev": null,
+    "delta_score": null
    },
    {
     "model_id": "yi-34b",
@@ -462,10 +582,34 @@
     "delta_score": 0
    },
    {
+    "model_id": "mistral-7b-instruct",
+    "score": 64.9,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
     "model_id": "yi-15-9b",
     "score": 61.5,
     "rank_prev": 3,
     "delta_score": 0
+   },
+   {
+    "model_id": "llama-3-8b",
+    "score": 58,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-2-13b",
+    "score": 57.8,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-2-7b",
+    "score": 52.9,
+    "rank_prev": null,
+    "delta_score": null
    }
   ],
   "openllm_hellaswag": [],
@@ -473,9 +617,57 @@
   "openllm_gsm8k": [],
   "openllm_bbh": [
    {
+    "model_id": "llama-31-70b",
+    "score": 69.2,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-33-70b",
+    "score": 69.2,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "mistral-large-2411",
+    "score": 67,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "phi-4",
+    "score": 66.7,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-3-70b",
+    "score": 65.2,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "phi-3-medium",
+    "score": 63.8,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "phi-3-small",
+    "score": 62,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
     "model_id": "yi-15-34b",
     "score": 60.7,
     "rank_prev": 1,
+    "delta_score": 0
+   },
+   {
+    "model_id": "yi-15-9b",
+    "score": 55.3,
+    "rank_prev": 3,
     "delta_score": 0
    },
    {
@@ -485,16 +677,76 @@
     "delta_score": 0
    },
    {
-    "model_id": "yi-15-9b",
-    "score": 55.3,
-    "rank_prev": 3,
-    "delta_score": 0
+    "model_id": "llama-2-70b",
+    "score": 54.6,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-31-8b",
+    "score": 50.8,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "mixtral-8x7b",
+    "score": 50.7,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "mistral-nemo",
+    "score": 50.2,
+    "rank_prev": null,
+    "delta_score": null
    },
    {
     "model_id": "llama-3-8b",
-    "score": 41.5,
+    "score": 48.9,
     "rank_prev": 4,
-    "delta_score": 0
+    "delta_score": 7.4
+   },
+   {
+    "model_id": "ministral-8b",
+    "score": 47.4,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "mistral-7b-instruct",
+    "score": 47,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-32-3b",
+    "score": 45.9,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "mistral-7b",
+    "score": 45.1,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-2-13b",
+    "score": 41.1,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-2-7b",
+    "score": 34.8,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
+    "model_id": "llama-32-1b",
+    "score": 34.7,
+    "rank_prev": null,
+    "delta_score": null
    }
   ],
   "livecodebench": [

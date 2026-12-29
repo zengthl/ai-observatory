@@ -1,29 +1,29 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "sources": {
   "artificial_analysis": {
    "status": "unavailable",
-   "fetched_at": "2026-12-28T01:53:56.314Z"
+   "fetched_at": "2026-12-29T04:05:53.336Z"
   },
   "lmarena": {
    "status": "unavailable",
-   "fetched_at": "2026-12-28T01:53:56.314Z"
+   "fetched_at": "2026-12-29T04:05:53.336Z"
   },
   "swebench": {
    "status": "ok",
-   "fetched_at": "2026-12-28T01:53:56.314Z"
+   "fetched_at": "2026-12-29T04:05:53.336Z"
   },
   "livebench": {
    "status": "ok",
-   "fetched_at": "2026-12-28T01:53:56.314Z"
+   "fetched_at": "2026-12-29T04:05:53.336Z"
   },
   "openllm": {
    "status": "ok",
-   "fetched_at": "2026-12-28T01:53:56.314Z"
+   "fetched_at": "2026-12-29T04:05:53.336Z"
   },
   "livecodebench": {
    "status": "ok",
-   "fetched_at": "2026-12-28T01:53:56.314Z"
+   "fetched_at": "2026-12-29T04:05:53.336Z"
   }
  },
  "llm": {
@@ -479,15 +479,15 @@
     "delta_score": 0
    },
    {
-    "model_id": "yi-15-9b",
-    "score": 55.3,
-    "rank_prev": 2,
-    "delta_score": 0
-   },
-   {
     "model_id": "yi-34b",
     "score": 55.3,
     "rank_prev": 3,
+    "delta_score": 0
+   },
+   {
+    "model_id": "yi-15-9b",
+    "score": 55.3,
+    "rank_prev": 2,
     "delta_score": 0
    },
    {
@@ -633,216 +633,216 @@
     "resolved_pct": 79.2,
     "agent": "Sonar Foundation Agent",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 1,
+    "delta_score": 0
    },
    {
     "model_id": "doubao-seed-code",
     "resolved_pct": 78.8,
     "agent": "TRAE",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 2,
+    "delta_score": 0
    },
    {
     "model_id": "gemini-3-pro",
     "resolved_pct": 77.4,
     "agent": "live-SWE-agent",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 3,
+    "delta_score": 0
    },
    {
     "model_id": "claude-sonnet-4",
     "resolved_pct": 76.8,
     "agent": "EPAM AI/Run Developer Agent",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 4,
+    "delta_score": 0
    },
    {
     "model_id": "gemini-3-flash",
     "resolved_pct": 75.8,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.35596413079999994,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 5,
+    "delta_score": 0
    },
    {
     "model_id": "minimax-m2-5",
     "resolved_pct": 75.8,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.073289987844,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 6,
+    "delta_score": 0
    },
    {
     "model_id": "claude-opus-4-6",
     "resolved_pct": 75.6,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.5515226445,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 7,
+    "delta_score": 0
    },
    {
     "model_id": "claude-sonnet-4-6",
     "resolved_pct": 74.8,
     "agent": "Harness AI",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 8,
+    "delta_score": 0
    },
    {
     "model_id": "claude-sonnet-4-5",
     "resolved_pct": 74.8,
     "agent": "Sonar Foundation Agent",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 9,
+    "delta_score": 0
    },
    {
     "model_id": "gpt-5",
     "resolved_pct": 74.4,
     "agent": "Prometheus-v1.2.1",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 10,
+    "delta_score": 0
    },
    {
     "model_id": "glm-5",
     "resolved_pct": 72.8,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.53438913622,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 11,
+    "delta_score": 0
    },
    {
     "model_id": "kimi-k2",
     "resolved_pct": 71.2,
     "agent": "Lingxi v1.5",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 12,
+    "delta_score": 0
    },
    {
     "model_id": "kimi-k2-5",
     "resolved_pct": 70.8,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.14655374074400002,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 13,
+    "delta_score": 0
    },
    {
     "model_id": "deepseek-v3-2",
     "resolved_pct": 70,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.4478464965,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 14,
+    "delta_score": 0
    },
    {
     "model_id": "qwen3-coder-480b",
     "resolved_pct": 69.6,
     "agent": "OpenHands",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 15,
+    "delta_score": 0
    },
    {
     "model_id": "glm-46",
     "resolved_pct": 68.2,
     "agent": "Undisclosed",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 16,
+    "delta_score": 0
    },
    {
     "model_id": "claude-haiku-4-5",
     "resolved_pct": 66.6,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.33092443610000005,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 17,
+    "delta_score": 0
    },
    {
     "model_id": "o4-mini",
     "resolved_pct": 64.6,
     "agent": "PatchPilot-v1.1",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 18,
+    "delta_score": 0
    },
    {
     "model_id": "glm-45",
     "resolved_pct": 64.2,
     "agent": "Undisclosed",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 19,
+    "delta_score": 0
    },
    {
     "model_id": "minimax-m2",
     "resolved_pct": 61,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.42825617729,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 20,
+    "delta_score": 0
    },
    {
     "model_id": "o3",
     "resolved_pct": 58.4,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.333652748,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 21,
+    "delta_score": 0
    },
    {
     "model_id": "gemini-25-pro",
     "resolved_pct": 53.6,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.28837209562500005,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 22,
+    "delta_score": 0
    },
    {
     "model_id": "o3-mini",
     "resolved_pct": 42.4,
     "agent": "Agentless Lite",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 23,
+    "delta_score": 0
    },
    {
     "model_id": "qwen25-coder-32b",
     "resolved_pct": 38,
     "agent": "Skywork-SWE-32B",
     "cost_usd_per_instance": null,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 24,
+    "delta_score": 0
    },
    {
     "model_id": "gemini-25-flash",
     "resolved_pct": 28.73,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.13388571835,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 25,
+    "delta_score": 0
    },
    {
     "model_id": "gpt-oss-120b",
     "resolved_pct": 26,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.05711905579999999,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 26,
+    "delta_score": 0
    },
    {
     "model_id": "llama-4-maverick",
     "resolved_pct": 21.04,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.31370609759999996,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 27,
+    "delta_score": 0
    }
   ],
   "terminal_bench": []

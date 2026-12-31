@@ -1,29 +1,29 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "sources": {
   "artificial_analysis": {
    "status": "unavailable",
-   "fetched_at": "2026-12-30T02:22:08.545Z"
+   "fetched_at": "2026-12-31T02:05:50.770Z"
   },
   "lmarena": {
    "status": "unavailable",
-   "fetched_at": "2026-12-30T02:22:08.545Z"
+   "fetched_at": "2026-12-31T02:05:50.770Z"
   },
   "swebench": {
    "status": "ok",
-   "fetched_at": "2026-12-30T02:22:08.545Z"
+   "fetched_at": "2026-12-31T02:05:50.770Z"
   },
   "livebench": {
    "status": "ok",
-   "fetched_at": "2026-12-30T02:22:08.545Z"
+   "fetched_at": "2026-12-31T02:05:50.770Z"
   },
   "openllm": {
    "status": "ok",
-   "fetched_at": "2026-12-30T02:22:08.545Z"
+   "fetched_at": "2026-12-31T02:05:50.770Z"
   },
   "livecodebench": {
    "status": "ok",
-   "fetched_at": "2026-12-30T02:22:08.545Z"
+   "fetched_at": "2026-12-31T02:05:50.770Z"
   }
  },
  "llm": {
@@ -481,13 +481,13 @@
    {
     "model_id": "yi-15-9b",
     "score": 55.3,
-    "rank_prev": 3,
+    "rank_prev": 2,
     "delta_score": 0
    },
    {
     "model_id": "yi-34b",
     "score": 55.3,
-    "rank_prev": 2,
+    "rank_prev": 3,
     "delta_score": 0
    },
    {
@@ -717,6 +717,14 @@
     "delta_score": 0
    },
    {
+    "model_id": "gemini-35-flash",
+    "resolved_pct": 71.8,
+    "agent": "mini-SWE-agent",
+    "cost_usd_per_instance": null,
+    "rank_prev": null,
+    "delta_score": null
+   },
+   {
     "model_id": "kimi-k2",
     "resolved_pct": 71.2,
     "agent": "Lingxi v1.5",
@@ -821,14 +829,6 @@
     "delta_score": 0
    },
    {
-    "model_id": "gemini-25-flash",
-    "resolved_pct": 28.73,
-    "agent": "mini-SWE-agent",
-    "cost_usd_per_instance": 0.13388571835,
-    "rank_prev": 25,
-    "delta_score": 0
-   },
-   {
     "model_id": "gpt-oss-120b",
     "resolved_pct": 26,
     "agent": "mini-SWE-agent",
@@ -837,8 +837,16 @@
     "delta_score": 0
    },
    {
+    "model_id": "gemini-25-flash",
+    "resolved_pct": 24.6,
+    "agent": "mini-SWE-agent",
+    "cost_usd_per_instance": 0.13388571835,
+    "rank_prev": 25,
+    "delta_score": -4.1
+   },
+   {
     "model_id": "llama-4-maverick",
-    "resolved_pct": 21.04,
+    "resolved_pct": 21,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.31370609759999996,
     "rank_prev": 27,

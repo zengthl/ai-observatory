@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "names": [
   "Claude 4 Opus",
   "GPT 5.2",
@@ -10,7 +10,6 @@
   "o1-preview",
   "Claude 3.5 Sonnet",
   "Claude 3.7 Sonnet w/ Review Heavy",
-  "swe-search",
   "4x Scaled",
   "Qwen3-Coder-30B-A3B-Instruct",
   "TTS(Bo16)",
@@ -35,7 +34,6 @@
   "Qwen2.5 (7B + 72B)",
   "Lingma SWE-GPT 72b (v0925)",
   "Lingma SWE-GPT 72b (v0918)",
-  "GPT 4.1 mini",
   "MCTS Refine 7B",
   "GPT-4 (1106)",
   "Lingma SWE-GPT 7b (v0925)",
@@ -100,7 +98,9 @@
   "Yi-6B-Chat",
   "amazon.nova-lite-v1:0",
   "amazon.nova-micro-v1:0",
-  "amazon.nova-pro-v1:0"
+  "amazon.nova-pro-v1:0",
+  "azerogpt",
+  "chatgpt-4o-latest-2025-01-29"
  ],
- "total": 679
+ "total": 677
 }

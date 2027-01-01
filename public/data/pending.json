@@ -1,16 +1,20 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "names": [
+  "KAT-Coder",
   "Claude 4 Opus",
   "GPT 5.2",
   "GPT 5.2 Codex",
+  "Qwen3-Coder-Next",
   "Claude 3.7 Sonnet",
   "GPT 5.1",
   "GPT 5.1 Codex",
+  "Qwen3.5-27B",
   "o1-preview",
   "Claude 3.5 Sonnet",
   "Claude 3.7 Sonnet w/ Review Heavy",
   "4x Scaled",
+  "Qwen-Plus",
   "Qwen3-Coder-30B-A3B-Instruct",
   "TTS(Bo16)",
   "Devstral Small (2512)",
@@ -96,11 +100,7 @@
   "Reflection-Llama-3.1-70B",
   "Starling-LM-7B-beta",
   "Yi-6B-Chat",
-  "amazon.nova-lite-v1:0",
-  "amazon.nova-micro-v1:0",
-  "amazon.nova-pro-v1:0",
-  "azerogpt",
-  "chatgpt-4o-latest-2025-01-29"
+  "amazon.nova-lite-v1:0"
  ],
- "total": 677
+ "total": 681
 }

@@ -1,29 +1,29 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "sources": {
   "artificial_analysis": {
    "status": "unavailable",
-   "fetched_at": "2027-01-01T02:21:32.664Z"
+   "fetched_at": "2027-01-02T02:22:32.202Z"
   },
   "lmarena": {
    "status": "unavailable",
-   "fetched_at": "2027-01-01T02:21:32.664Z"
+   "fetched_at": "2027-01-02T02:22:32.202Z"
   },
   "swebench": {
    "status": "ok",
-   "fetched_at": "2027-01-01T02:21:32.664Z"
+   "fetched_at": "2027-01-02T02:22:32.202Z"
   },
   "livebench": {
    "status": "ok",
-   "fetched_at": "2027-01-01T02:21:32.664Z"
+   "fetched_at": "2027-01-02T02:22:32.202Z"
   },
   "openllm": {
    "status": "ok",
-   "fetched_at": "2027-01-01T02:21:32.664Z"
+   "fetched_at": "2027-01-02T02:22:32.202Z"
   },
   "livecodebench": {
    "status": "ok",
-   "fetched_at": "2027-01-01T02:21:32.664Z"
+   "fetched_at": "2027-01-02T02:22:32.202Z"
   }
  },
  "llm": {
@@ -479,15 +479,15 @@
     "delta_score": 0
    },
    {
-    "model_id": "yi-15-9b",
-    "score": 55.3,
-    "rank_prev": 2,
-    "delta_score": 0
-   },
-   {
     "model_id": "yi-34b",
     "score": 55.3,
     "rank_prev": 3,
+    "delta_score": 0
+   },
+   {
+    "model_id": "yi-15-9b",
+    "score": 55.3,
+    "rank_prev": 2,
     "delta_score": 0
    },
    {
@@ -633,23 +633,23 @@
     "resolved_pct": 81.2,
     "agent": "Lingxi",
     "cost_usd_per_instance": null,
-    "rank_prev": 6,
-    "delta_score": 5.4
+    "rank_prev": 1,
+    "delta_score": 0
    },
    {
     "model_id": "claude-sonnet-4-5",
     "resolved_pct": 79.4,
     "agent": "InfCode",
     "cost_usd_per_instance": null,
-    "rank_prev": 9,
-    "delta_score": 4.6
+    "rank_prev": 2,
+    "delta_score": 0
    },
    {
     "model_id": "claude-opus-4-5",
     "resolved_pct": 79.2,
     "agent": "Sonar Foundation Agent",
     "cost_usd_per_instance": null,
-    "rank_prev": 1,
+    "rank_prev": 3,
     "delta_score": 0
    },
    {
@@ -657,7 +657,7 @@
     "resolved_pct": 78.8,
     "agent": "TRAE",
     "cost_usd_per_instance": null,
-    "rank_prev": 2,
+    "rank_prev": 4,
     "delta_score": 0
    },
    {
@@ -665,7 +665,7 @@
     "resolved_pct": 77.4,
     "agent": "live-SWE-agent",
     "cost_usd_per_instance": null,
-    "rank_prev": 3,
+    "rank_prev": 5,
     "delta_score": 0
    },
    {
@@ -673,7 +673,7 @@
     "resolved_pct": 76.8,
     "agent": "EPAM AI/Run Developer Agent",
     "cost_usd_per_instance": null,
-    "rank_prev": 4,
+    "rank_prev": 6,
     "delta_score": 0
    },
    {
@@ -681,7 +681,7 @@
     "resolved_pct": 75.8,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.35596413079999994,
-    "rank_prev": 5,
+    "rank_prev": 7,
     "delta_score": 0
    },
    {
@@ -689,7 +689,7 @@
     "resolved_pct": 75.6,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.5515226445,
-    "rank_prev": 7,
+    "rank_prev": 8,
     "delta_score": 0
    },
    {
@@ -697,7 +697,7 @@
     "resolved_pct": 74.8,
     "agent": "Harness AI",
     "cost_usd_per_instance": null,
-    "rank_prev": 8,
+    "rank_prev": 9,
     "delta_score": 0
    },
    {
@@ -801,15 +801,15 @@
     "resolved_pct": 60.4,
     "agent": "harmony-agent",
     "cost_usd_per_instance": 0,
-    "rank_prev": null,
-    "delta_score": null
+    "rank_prev": 22,
+    "delta_score": 0
    },
    {
     "model_id": "o3",
     "resolved_pct": 58.4,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.333652748,
-    "rank_prev": 22,
+    "rank_prev": 23,
     "delta_score": 0
    },
    {
@@ -817,7 +817,7 @@
     "resolved_pct": 53.6,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.28837209562500005,
-    "rank_prev": 23,
+    "rank_prev": 24,
     "delta_score": 0
    },
    {
@@ -825,7 +825,7 @@
     "resolved_pct": 42.4,
     "agent": "Agentless Lite",
     "cost_usd_per_instance": null,
-    "rank_prev": 24,
+    "rank_prev": 25,
     "delta_score": 0
    },
    {
@@ -833,7 +833,7 @@
     "resolved_pct": 38,
     "agent": "Skywork-SWE-32B",
     "cost_usd_per_instance": null,
-    "rank_prev": 25,
+    "rank_prev": 26,
     "delta_score": 0
    },
    {
@@ -841,7 +841,7 @@
     "resolved_pct": 26,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.05711905579999999,
-    "rank_prev": 26,
+    "rank_prev": 27,
     "delta_score": 0
    },
    {
@@ -849,7 +849,7 @@
     "resolved_pct": 24.6,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.13388571835,
-    "rank_prev": 27,
+    "rank_prev": 28,
     "delta_score": 0
    },
    {
@@ -857,7 +857,7 @@
     "resolved_pct": 21,
     "agent": "mini-SWE-agent",
     "cost_usd_per_instance": 0.31370609759999996,
-    "rank_prev": 28,
+    "rank_prev": 29,
     "delta_score": 0
    }
   ],
